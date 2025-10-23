@@ -1,0 +1,6 @@
+# These are git submodules - managed separately
+blocky-cli/
+blocky-core/
+blocky-extension/
+blocky-filter/
+blocky-parser/
